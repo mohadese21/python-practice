@@ -46,3 +46,20 @@ class SoloRoutine(DanceSession):
 session1 = SoloRoutine("Hip_Hop", 15, 105)
 print(session1.summary())
 print(session1.tempo_info())
+
+class DanceMove:
+     def perform(self) -> str:
+         return "performing a basics step"
+
+class SpinMove(DanceMove):
+       def perform(self) -> str:
+           return "spinning cleanly on the beat"
+
+class JumpMove(DanceMove):
+      def perform(self) -> str:
+          return "Jumping high on the drop"
+
+moves = [DanceMove(), SpinMove(),JumpMove()]
+
+for move in moves:
+    print(move.perform())
