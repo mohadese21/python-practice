@@ -63,3 +63,18 @@ moves = [DanceMove(), SpinMove(),JumpMove()]
 
 for move in moves:
     print(move.perform())
+
+class DanceMusic:
+     def __init__(self, volume=50):
+         self.__volume = 50
+         self.volume = volume 
+       
+     @property
+     def volume(self):
+         return self.__volume 
+       
+     @volume.setter
+     def volume(self, v):
+         self.__volume = min(100, max(0, v))
+m = DanceMusic(140)
+print(m.volume)
