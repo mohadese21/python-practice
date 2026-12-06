@@ -78,3 +78,14 @@ class DanceMusic:
          self.__volume = min(100, max(0, v))
 m = DanceMusic(140)
 print(m.volume)
+
+from abc import ABC, abstractmethod
+
+class DanceMove(ABC):
+     @abstractmethod
+     def perform(self) -> str: ...
+
+class Spin(DanceMove):
+      def perform(self) -> str: return "Spinning 360"
+
+print(Spin().perform())
